@@ -1,0 +1,5 @@
+Name: Rahul Mehta
+Skills: React, TypeScript, Node.js, GraphQL
+Experience: 2 years frontend development
+Project: Built a real-time dashboard for logistics tracking
+Education: B.Tech IT

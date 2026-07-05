@@ -1,0 +1,5 @@
+Name: Ananya Rao
+Skills: Python, Django, REST APIs, PostgreSQL, Docker
+Experience: 4 years backend development at a fintech startup
+Project: Built a payment reconciliation service handling 1M+ transactions/day
+Education: B.Tech Computer Science, VCE

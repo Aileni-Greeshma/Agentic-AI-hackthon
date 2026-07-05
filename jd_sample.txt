@@ -1,0 +1,6 @@
+Job Title: Backend Software Engineer
+Company: A fast-growing fintech startup
+Required Skills: Python, Django or FastAPI, PostgreSQL, REST APIs, Docker
+Experience Required: 3-5 years
+Role: Design and build scalable backend services for a payments platform.
+Responsibilities: API development, database design, code review, mentoring juniors.

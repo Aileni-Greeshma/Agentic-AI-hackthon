@@ -1,0 +1,5 @@
+Name: Sophia D'Souza
+Skills: Python, Machine Learning, Scikit-learn, Pandas, SQL
+Experience: 3 years as a data scientist in retail analytics
+Project: Built a churn prediction model improving retention by 12%
+Education: M.Tech Data Science

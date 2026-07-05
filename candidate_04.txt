@@ -1,0 +1,5 @@
+Name: Karan Verma
+Skills: Java, Spring Boot, Microservices, Kafka
+Experience: 5 years backend engineering in e-commerce
+Project: Migrated monolith to microservices, reduced latency by 40%
+Education: B.E Computer Engineering
